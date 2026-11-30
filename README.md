@@ -1,16 +1,67 @@
-## Hi there 👋
 
-<!--
-**sthefanedev/sthefanedev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou a Sthefane! 👋
 
-Here are some ideas to get you started:
+### Desenvolvedora em formação | Full Stack Development | ADS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou estudante de Análise e Desenvolvimento de Sistemas e Design de Produto, apaixonada por tecnologia, desenvolvimento de software e criação de soluções digitais.
+
+Tenho interesse em Desenvolvimento Full Stack, integrando conhecimentos de programação, design e experiência do usuário.
+
+---
+
+### 💻 Tecnologias e ferramentas
+
+**Desenvolvimento**
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- Python
+
+**Design e prototipação**
+- Figma
+- Adobe Photoshop
+- Excalidraw
+
+**Ferramentas**
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+### 📚 Atualmente estudando
+
+- PHP
+- Análise de Dados com Inteligência Artificial
+- Desenvolvimento de Aplicativos Computacionais
+
+### ☁️ Próximos passos
+
+- AWS Cloud
+- Desenvolvimento Back-end
+- APIs e integração de sistemas
+- Banco de dados
+
+---
+
+### 🎯 Áreas de interesse
+
+- Desenvolvimento Full Stack
+- Desenvolvimento de Software
+- Cloud Computing
+- Análise de Dados e Inteligência Artificial
+- UX/UI Design
+- Design de Produto
+
+---
+
+### 🚀 Projetos em destaque
+
+- Carrinho de Compras — Projeto acadêmico de ADS
+- Lava-rápido — Projeto de portfólio
+- Projetos práticos de desenvolvimento web
+
+---
+
+**Sthefane Design & Code**

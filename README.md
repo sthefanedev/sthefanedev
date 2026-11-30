@@ -2,7 +2,9 @@
 # Olá, eu sou a Sthefane! 👋
 
 <p align="center">
-  <img src="assets/developer.gif" width="700">
+  <img src="./assets/sthefane-design-code.gif"
+       width="700"
+       alt="Sthefane Design and Code">
 </p>
 
 ### Desenvolvedora em formação | Full Stack Development | ADS

@@ -1,6 +1,10 @@
 
 # Olá, eu sou a Sthefane! 👋
 
+<p align="center">
+  <img src="assets/developer.gif" width="700">
+</p>
+
 ### Desenvolvedora em formação | Full Stack Development | ADS
 
 Sou estudante de Análise e Desenvolvimento de Sistemas e Design de Produto, apaixonada por tecnologia, desenvolvimento de software e criação de soluções digitais.
